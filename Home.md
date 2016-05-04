@@ -1,1 +1,1 @@
-Welcome to the ProgressScreen wiki!
+[Send AppleScript from the JSS](https://github.com/jason-tratta/ProgressScreen/wiki/Send-Applescript-Commands-from-the-JSS)
